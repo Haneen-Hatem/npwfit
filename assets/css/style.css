@@ -1,0 +1,167 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  --primary: #4a5c3c;
+  --secondary: #355120;
+  --third: #a9b256;
+  --text: #364038;
+  --warning: #c09300;
+  --white: #fff;
+  --black: #000;
+  --light: #fffbf2;
+  --dark: #111111;
+  --gray: #6c757d;
+  --gray-dark: #343a40;
+}
+
+/* ========== Start NavbarWave ==========*/
+.wave_image {
+  position: relative;
+}
+
+.wave_image img {
+  position: absolute;
+  top: 5px;
+  width: 100px;
+  height: 100px;
+  margin: 0px 56px;
+}
+.wave_image .wave {
+  width: 100%;
+  height: 180px;
+  display: block;
+}
+
+/* ================== Start Media Queries ==================*/
+@media (max-width: 768px) {
+  .wave_image .wave {
+    height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wave_image img {
+    width: 80px;
+    height: 80px;
+    margin: 0px 30px;
+  }
+  .wave_image .wave {
+    height: 180px;
+  }
+}
+/* ================== End Media Queries ================== */
+
+/* ========== End NavbarWave ========== */
+
+/* ========== Start Onboarding Page ========== */
+.onboarging {
+  padding: 110px 0px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+}
+.onboarging img {
+  width: 294px;
+  height: 260px;
+}
+
+.onboarging footer {
+  min-height: 33vh;
+  display: flex;
+  text-transform: capitalize;
+}
+.onboarging footer h3 {
+  width: 100%;
+  color: #11111b;
+  font-size: clamp(1rem, 1.5vw, 2rem);
+  margin-top: auto;
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.onboarging footer a {
+  color: #355120;
+  font-family: "Dancing Script", cursive;
+}
+/* ========== End Onboarding Page ========== */
+
+/* ================== Start Phone Number Page ================== */
+.login-header .texts {
+  text-align: center;
+  text-transform: capitalize;
+}
+.login-header .texts h3 {
+  color: var(--text);
+  font-size: clamp(1.6rem, 2.5vw, 3rem);
+  font-weight: bold;
+  letter-spacing: 1.2px;
+}
+.login-header .texts h4 {
+  color: var(--black);
+  font-size: clamp(1rem, 1.5vw, 2rem);
+  margin: 30px auto 40px;
+}
+.login-header form {
+  width: 55%;
+  margin: auto;
+}
+.login-header form .form-select,
+.login-header form .form-control {
+  width: 100%;
+  height: 40px;
+  border: 2px solid var(--black);
+  border-radius: 6px;
+  color: var(--black);
+  font-weight: 600;
+}
+.login-header form .form-control {
+  width: 100%;
+  box-shadow: none;
+}
+.login-header form .form-label {
+  color: var(--black);
+  font-weight: 700;
+  transform: translateY(7px);
+}
+.login-header form .btn {
+  background-color: var(--secondary);
+  width: 348px;
+  height: 40px;
+  color: var(--light);
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 90px auto 0px !important;
+}
+
+/* ================== Start Media Queries ================== */
+@media (max-width: 1024px) {
+  .login-header form,
+  .login-header form .btn {
+    width: 70%;
+  }
+}
+@media (max-width: 480px) {
+  .login-header form {
+    width: 90%;
+  }
+  .login-header form .btn {
+    width: 80%;
+  }
+}
+/* ================== End Media Queries ================== */
+
+/* ================== Start Phone Number Page ================== */
